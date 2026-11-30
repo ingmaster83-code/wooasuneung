@@ -7,7 +7,7 @@ OUT = ROOT / "_site"
 BASE = "https://wooasuneung.wooahouse.com"
 SITE = "우아수능"
 ICON = "📝"
-NAVER_TOKEN = ""  # 네이버 서치어드바이저 소유확인 메타 태그 값(사용자에게 받아서 채운다)
+NAVER_TOKEN = "ce9fbd5f2187475149b2ef2adcddab4c5f849c15"  # 네이버 서치어드바이저 소유확인 메타 태그 값
 esc = html.escape
 
 NAV = [("수능 등급컷", "/exam/"), ("모의평가", "/mock/"), ("과목별 추이", "/subject/"), ("성적 계산기", "/calculator/"), ("응시현황", "/stats/"), ("성적표 읽기", "/guide/")]
