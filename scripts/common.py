@@ -15,7 +15,7 @@ NAV = [("수능 등급컷", "/exam/"), ("모의평가", "/mock/"), ("과목별 �
 RELATED = [("우아급식 학교 급식·시험일정", "https://wooameal.wooahouse.com/"), ("우아학군 학교×아파트", "https://wooahakgun.wooahouse.com/"),
            ("우아학원 학원 찾기", "https://wooahagwon.wooahouse.com/"), ("우아전공 대학 학과·등록금", "https://wooamajor.wooahouse.com/"),
            ("우아고사 검정고시·자격시험", "https://wooagosapass.wooahouse.com/"), ("우아달력 공휴일·음력", "https://wooacal.wooahouse.com/"),
-           ("우아나이 만 나이 계산", "https://wooaage.wooahouse.com/")]
+           ("우아대학 대학·학과 경쟁률", "https://wooauniv.wooahouse.com/")]
 CSS_A = "display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit"
 
 _JOSA = re.compile(r'(\S)((?:</[a-z]+>)*)(이\(가\)|은\(는\)|을\(를\)|과\(와\)|으로\(로\))')
